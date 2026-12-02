@@ -1,0 +1,14 @@
+node_modules/
+.vercel/
+.grok/
+.env
+.env.*
+!.env.example
+*.log
+.node_modules.lock
+.project_id
+/screenshots/
+/AGENTS.md
+/TODO.md
+/plan.md
+/startup.sh
